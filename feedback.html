@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IMA-JUKU Vol.08 終了後アンケート</title>
+    <title>IMA-JUKU Vol.10 終了後アンケート</title>
     <style>
         * {
             margin: 0;
@@ -275,21 +275,20 @@
 <body>
     <div class="container">
         <div class="header">
-            <h1>IMA-JUKU Real Vol.08</h1>
-            <p class="subtitle">終了後アンケート｜2026年6月26日｜太郎坊ベース</p>
+            <h1>IMA-JUKU Real Vol.10</h1>
+            <p class="subtitle">終了後アンケート｜2026年8月28日｜太郎坊ベース</p>
         </div>
 
         <form class="form-content" action="https://formspree.io/f/mdkyeywy" method="POST">
             <div class="intro">
-                <p>本日はIMA-JUKUにご参加いただき、ありがとうございました！<br><br>
-                    「チャットから、エージェントへ — Codexアプリを使い倒す」をテーマに、AGENTS.md（AIへの引き継ぎ書）やskill（得意技の登録）まで体験いただきました。<br>
-                    率直なご感想をお聞かせください（2〜3分で完了します）。</p>
+                <p>先日はIMA-JUKUにご参加いただき、ありがとうございました！<br><br>
+                    今後の内容をより良くしていくため、率直なご感想をお聞かせください（2〜3分で完了します）。</p>
             </div>
 
-            <input type="hidden" name="_subject" value="【IMA-JUKU】Vol.08 終了後アンケート回答（6/26開催分）">
+            <input type="hidden" name="_subject" value="【IMA-JUKU】Vol.10 終了後アンケート回答（8/28開催分）">
             <input type="hidden" name="アンケート種別" value="終了後アンケート">
-            <input type="hidden" name="開催日" value="2026年6月26日">
-            <input type="hidden" name="回" value="Vol.08">
+            <input type="hidden" name="開催日" value="2026年8月28日">
+            <input type="hidden" name="回" value="Vol.10">
             <input type="text" name="_gotcha" style="display:none">
 
             <!-- お名前 -->
@@ -333,61 +332,44 @@
                 </div>
             </div>
 
-            <!-- Codex（エージェント型AI）の手応え -->
+            <!-- 特に参考になった内容 -->
             <div class="question-block">
                 <div class="question-label">
-                    「チャット」と「エージェント」の違いは腹落ちしましたか？<span class="required">*</span>
+                    特に参考になった内容はどれですか？
                 </div>
-                <div class="question-description">AIに「聞く」から「任せる」へ──代わりに手を動かしてくれる、という感覚について。</div>
-                <div class="radio-group">
-                    <div class="radio-option">
-                        <input type="radio" id="codex1" name="codex_feel" value="はっきりわかった。チャットとは別物だと実感した" required>
-                        <label for="codex1">はっきりわかった。チャットとは別物だと実感した</label>
+                <div class="question-description">複数選択可</div>
+                <div class="ai-tools-grid">
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="useful1" name="useful_parts" value="前半の解説（テーマの説明・最新動向）">
+                        <label for="useful1">前半の解説（テーマの説明・最新動向）</label>
                     </div>
-                    <div class="radio-option">
-                        <input type="radio" id="codex2" name="codex_feel" value="違いはわかったが、まだ自分で使いこなせる自信はない" required>
-                        <label for="codex2">違いはわかったが、まだ自分で使いこなせる自信はない</label>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="useful2" name="useful_parts" value="自分の課題を言葉にする時間">
+                        <label for="useful2">自分の課題を言葉にする時間</label>
                     </div>
-                    <div class="radio-option">
-                        <input type="radio" id="codex3" name="codex_feel" value="正直、まだピンとこない部分が多い" required>
-                        <label for="codex3">正直、まだピンとこない部分が多い</label>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="useful3" name="useful_parts" value="実演・デモ">
+                        <label for="useful3">実演・デモ</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="useful4" name="useful_parts" value="他の参加者との質疑・ディスカッション">
+                        <label for="useful4">他の参加者との質疑・ディスカッション</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="useful5" name="useful_parts" value="懇親会での会話">
+                        <label for="useful5">懇親会での会話</label>
                     </div>
                 </div>
+                <textarea name="useful_parts_detail" placeholder="具体的に印象に残った内容があれば教えてください" style="margin-top: 12px;"></textarea>
             </div>
 
-            <!-- 使い倒すで響いた機能 -->
+            <!-- 自分の仕事に効きそうなもの -->
             <div class="question-block">
                 <div class="question-label">
-                    「使い倒す」3つの中で、一番“使えそう”と思ったのは？<span class="required">*</span>
+                    今日いちばん「自分の仕事に効きそう」と思ったのはどれですか？<span class="required">*</span>
                 </div>
-                <div class="question-description">ご自身の仕事に効きそうなものを1つ選んでください。</div>
-                <div class="radio-group">
-                    <div class="radio-option">
-                        <input type="radio" id="lp1" name="useful_feature" value="AGENTS.md（AIへの引き継ぎ書）" required>
-                        <label for="lp1">AGENTS.md（AIへの引き継ぎ書／うちのやり方を覚えさせる）</label>
-                    </div>
-                    <div class="radio-option">
-                        <input type="radio" id="lp2" name="useful_feature" value="skill（得意技の登録）" required>
-                        <label for="lp2">skill（得意技の登録／一度教えた作業を呼ぶだけ）</label>
-                    </div>
-                    <div class="radio-option">
-                        <input type="radio" id="lp3" name="useful_feature" value="留守番（Codex Cloud・並列・スマホ操作）" required>
-                        <label for="lp3">留守番（Codex Cloudに投げる・並列・スマホで承認）</label>
-                    </div>
-                    <div class="radio-option">
-                        <input type="radio" id="lp4" name="useful_feature" value="チャットとエージェントの住み分け" required>
-                        <label for="lp4">チャットとエージェントの住み分け（基本の考え方）</label>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 自分ごと：任せたい作業 -->
-            <div class="question-block">
-                <div class="question-label">
-                    あなたの会社で、Codexに“任せたい”作業は？<span class="required">*</span>
-                </div>
-                <div class="question-description">「誰がやっても同じ作業」から。例：月次の集計レポート、問い合わせメールの下書き、繰り返し事務の自動化。</div>
-                <textarea name="individual_work" required placeholder="例：毎月の売上集計をレポート化 / 問い合わせメールの下書きを量産 / ファイル整理を自動化"></textarea>
+                <div class="question-description">内容でも、実演で見た使い方でも構いません。理由も添えていただけると嬉しいです。</div>
+                <textarea name="most_relevant" required placeholder="例：実演で見たAIの使い方 / 自分の課題へのヒント"></textarea>
             </div>
 
             <!-- 個別ワーク満足度 -->
@@ -423,56 +405,38 @@
                 </div>
             </div>
 
-            <!-- 公開できたか -->
+            <!-- 月曜に試す1手 -->
             <div class="question-block">
                 <div class="question-label">
-                    AGENTS.md や skill を、自分でも作れそうですか？<span class="required">*</span>
+                    月曜に試す「1手」として、何を決めましたか？<span class="required">*</span>
                 </div>
-                <div class="question-description">「うちのルール」を5行書く・よくやる作業を1つ登録する、のハードル感について。</div>
-                <div class="scale-group">
-                    <div class="scale-option">
-                        <input type="radio" id="feel1" name="assistant_feeling" value="1" required>
-                        <label for="feel1" class="scale-label">1</label>
-                    </div>
-                    <div class="scale-option">
-                        <input type="radio" id="feel2" name="assistant_feeling" value="2" required>
-                        <label for="feel2" class="scale-label">2</label>
-                    </div>
-                    <div class="scale-option">
-                        <input type="radio" id="feel3" name="assistant_feeling" value="3" required>
-                        <label for="feel3" class="scale-label">3</label>
-                    </div>
-                    <div class="scale-option">
-                        <input type="radio" id="feel4" name="assistant_feeling" value="4" required>
-                        <label for="feel4" class="scale-label">4</label>
-                    </div>
-                    <div class="scale-option">
-                        <input type="radio" id="feel5" name="assistant_feeling" value="5" required>
-                        <label for="feel5" class="scale-label">5</label>
-                    </div>
-                </div>
-                <div class="scale-ends">
-                    <span>自信がない</span>
-                    <span>作れそう</span>
-                </div>
+                <div class="question-description">大きく変えなくて構いません。ひと工程だけ試してみる、が最初の1手です。</div>
+                <textarea name="next_action" required placeholder="例：今日見た使い方をひとつだけ自分の仕事で試してみる"></textarea>
             </div>
 
-            <!-- 今日一番の発見 -->
+            <!-- 時間配分 -->
             <div class="question-block">
                 <div class="question-label">
-                    今日一番の発見は何でしたか？<span class="required">*</span>
+                    「もっと時間を取ってほしかった」パートはありますか？<span class="required">*</span>
                 </div>
-                <div class="question-description">驚いたこと、「おお！」と思ったことを一言でお願いします。</div>
-                <textarea name="biggest_discovery" required placeholder="例：AGENTS.mdで毎回の説明が要らなくなること / Codex Cloudに投げれば外出中も進むこと"></textarea>
-            </div>
-
-            <!-- 宿題宣言 -->
-            <div class="question-block">
-                <div class="question-label">
-                    次回までに試す「宿題」を宣言してください<span class="required">*</span>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="time1" name="more_time" value="概論（テーマの解説）" required>
+                        <label for="time1">概論（テーマの解説）</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="time2" name="more_time" value="課題ヒアリング（自分の課題を言葉にする時間）" required>
+                        <label for="time2">課題ヒアリング（自分の課題を言葉にする時間）</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="time3" name="more_time" value="実演" required>
+                        <label for="time3">実演</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="time4" name="more_time" value="どれも適切だった" required>
+                        <label for="time4">どれも適切だった</label>
+                    </div>
                 </div>
-                <div class="question-description">今日の3つの宿題：①アプリを開いて日本語で1回頼む ②AGENTS.mdを5行書く ③よくやる作業を1つskill化。どれをやりますか？</div>
-                <textarea name="homework_declaration" required placeholder="例：AGENTS.mdを5行書く / 月次レポートをCodexに任せる / ひとつの作業をskillにする"></textarea>
             </div>
 
             <!-- 改善点 -->
@@ -517,8 +481,12 @@
                 <div class="question-description">複数選択可</div>
                 <div class="ai-tools-grid">
                     <div class="checkbox-option">
-                        <input type="checkbox" id="theme1" name="future_themes" value="AGENTS.md・skillの実践（自分仕様に育てる）">
-                        <label for="theme1">AGENTS.md・skillの実践（自分仕様に育てる）</label>
+                        <input type="checkbox" id="theme1" name="future_themes" value="自分用のAIを育てる（覚えさせる・呼び出す）">
+                        <label for="theme1">自分用のAIを育てる（覚えさせる・呼び出す）</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="theme7" name="future_themes" value="AIを使うためのPC・環境の選び方">
+                        <label for="theme7">AIを使うためのPC・環境の選び方</label>
                     </div>
                     <div class="checkbox-option">
                         <input type="checkbox" id="theme2" name="future_themes" value="画像・動画生成AIの活用">
@@ -543,13 +511,63 @@
                 </div>
             </div>
 
-            <!-- 太郎坊ベースについて -->
+            <!-- 会場・進行のペース -->
             <div class="question-block">
                 <div class="question-label">
-                    太郎坊ベースの雰囲気・食事について
+                    会場（太郎坊ベース）の居心地・進行のペースはいかがでしたか？<span class="required">*</span>
                 </div>
-                <div class="question-description">会場や懇親会についてのご感想があればお聞かせください。</div>
-                <textarea name="venue_feedback" placeholder="自由にご記入ください"></textarea>
+                <div class="scale-group">
+                    <div class="scale-option">
+                        <input type="radio" id="venue1" name="venue_rating" value="1" required>
+                        <label for="venue1" class="scale-label">1</label>
+                    </div>
+                    <div class="scale-option">
+                        <input type="radio" id="venue2" name="venue_rating" value="2" required>
+                        <label for="venue2" class="scale-label">2</label>
+                    </div>
+                    <div class="scale-option">
+                        <input type="radio" id="venue3" name="venue_rating" value="3" required>
+                        <label for="venue3" class="scale-label">3</label>
+                    </div>
+                    <div class="scale-option">
+                        <input type="radio" id="venue4" name="venue_rating" value="4" required>
+                        <label for="venue4" class="scale-label">4</label>
+                    </div>
+                    <div class="scale-option">
+                        <input type="radio" id="venue5" name="venue_rating" value="5" required>
+                        <label for="venue5" class="scale-label">5</label>
+                    </div>
+                </div>
+                <div class="scale-ends">
+                    <span>気になった</span>
+                    <span>ちょうどよかった</span>
+                </div>
+                <textarea name="venue_feedback" placeholder="会場・食事・進行について、ご感想があれば自由にご記入ください"></textarea>
+            </div>
+
+            <!-- 懇親会 -->
+            <div class="question-block">
+                <div class="question-label">
+                    懇親会の時間はいかがでしたか？<span class="required">*</span>
+                </div>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="party1" name="party_time" value="ちょうどよい" required>
+                        <label for="party1">ちょうどよい</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="party2" name="party_time" value="長い" required>
+                        <label for="party2">長い</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="party3" name="party_time" value="短い" required>
+                        <label for="party3">短い</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="party4" name="party_time" value="参加していない" required>
+                        <label for="party4">参加していない</label>
+                    </div>
+                </div>
             </div>
 
             <!-- 自由コメント -->
@@ -563,15 +581,35 @@
             <button type="submit" class="submit-button">送信する</button>
 
             <div class="footer-note">
-                本日はご参加ありがとうございました。<br>
-                アプリ＋AGENTS.md＋skillで、あなた専用の“デジタル従業員”を育てていきましょう。<br>
-                来月、宿題の成果を楽しみにしています！<br><br>
+                ご参加ありがとうございました。<br>
+                まずは月曜の「1手」から、一緒に走り出しましょう。<br><br>
                 ご不明な点やご相談がございましたら、お気軽にお問い合わせください。
             </div>
         </form>
     </div>
 
     <script>
+        // Override vol/date via URL params so future sessions don't need a redeploy:
+        //   /feedback?vol=11&date=2026-09-18
+        // Without params, the hard-coded defaults above stay in effect (works with JS disabled too).
+        (function () {
+            const params = new URLSearchParams(location.search);
+            const vol = params.get('vol');
+            const date = params.get('date');
+            if (!vol || !date) return;
+            const m = date.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+            if (!/^\d{1,2}$/.test(vol) || !m) return;
+            const volLabel = 'Vol.' + vol.padStart(2, '0');
+            const dateLabel = Number(m[1]) + '年' + Number(m[2]) + '月' + Number(m[3]) + '日';
+            const shortDate = Number(m[2]) + '/' + Number(m[3]);
+            document.title = 'IMA-JUKU ' + volLabel + ' 終了後アンケート';
+            document.querySelector('.header h1').textContent = 'IMA-JUKU Real ' + volLabel;
+            document.querySelector('.header .subtitle').textContent = '終了後アンケート｜' + dateLabel + '｜太郎坊ベース';
+            document.querySelector('input[name="_subject"]').value = '【IMA-JUKU】' + volLabel + ' 終了後アンケート回答（' + shortDate + '開催分）';
+            document.querySelector('input[name="開催日"]').value = dateLabel;
+            document.querySelector('input[name="回"]').value = volLabel;
+        })();
+
         document.querySelector('form').addEventListener('submit', function (e) {
             const submitButton = this.querySelector('button[type="submit"]');
             submitButton.disabled = true;
